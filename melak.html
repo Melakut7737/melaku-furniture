@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melaku Furniture | Custom Furniture & Workshop in Bishoftu</title>
+    <meta name="description" content="Premium custom furniture designed and crafted with quality, style, and care in Bishoftu. Explore our sofas, beds, wardrobes, dining tables, and bespoke wooden designs.">
+    <meta name="keywords" content="Furniture in Bishoftu, Custom Furniture in Bishoftu, Sofa in Bishoftu, Bed in Bishoftu, Furniture Workshop in Bishoftu, Melaku Furniture">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js"></script>
+</head>
+<body class="font-sans antialiased text-brand-text bg-brand-cream selection:bg-brand-wood selection:text-white">
+
+    <header class="site-header">
+        <div class="topbar">
+            <div class="topbar-inner">
+                <div class="topbar-contact">
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bishoftu, Ethiopia</span>
+                    <a href="tel:+251938266882"><i class="fa-solid fa-phone" aria-hidden="true"></i> +251 938 266 882</a>
+                </div>
+                <div class="topbar-socials" aria-label="Social media">
+                    <a href="https://www.facebook.com/profile.php?id=61593014336850" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/melatech11?igsh=N3E1d3g1eGJrd2V6" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@melaku1375" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav" id="navbar" aria-label="Main navigation">
+            <div class="nav-inner">
+                <a href="#home" class="brand-logo" aria-label="Melaku Furniture home">
+                    <img src="https://i.postimg.cc/1fYP77vq/file-00000000653c81f49de48092d78f5ddc.png" alt="">
+                    <span class="brand-wordmark"><strong>Melaku</strong><small>Furniture</small></span>
+                </a>
+
+                <div class="desktop-nav">
+                    <a href="#home"><span class="en-text">Home</span><span class="am-text">መነሻ ገጽ</span></a>
+                    <a href="#products"><span class="en-text">Products</span><span class="am-text">ምርቶች</span></a>
+                    <a href="#custom"><span class="en-text">Custom</span><span class="am-text">በብጁ</span></a>
+                    <a href="#about"><span class="en-text">About</span><span class="am-text">ስለ እኛ</span></a>
+                    <a href="#contact"><span class="en-text">Contact</span><span class="am-text">ያግኙን</span></a>
+                    <button id="langToggleBtn" class="nav-language" type="button" aria-label="Change language">
+                        <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                        <span id="langLabel">አማርኛ</span>
+                    </button>
+                    <a href="https://wa.me/251938266882" class="nav-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        <span class="en-text">Chat on WhatsApp</span><span class="am-text">በዋትስአፕ ያግኙን</span>
+                    </a>
+                </div>
+
+                <div class="mobile-controls">
+                    <button id="mobileLangBtn" class="mobile-language" type="button" aria-label="Change language">
+                        <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                    </button>
+                    <button id="mobileMenuBtn" class="mobile-menu-button" type="button" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false">
+                        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobileMenu" class="mobile-menu hidden">
+                <a href="#home"><span class="en-text">Home</span><span class="am-text">መነሻ ገጽ</span></a>
+                <a href="#products"><span class="en-text">Products</span><span class="am-text">ምርቶች</span></a>
+                <a href="#custom"><span class="en-text">Custom Furniture</span><span class="am-text">በብጁ የሚሰሩ</span></a>
+                <a href="#about"><span class="en-text">About Us</span><span class="am-text">ስለ እኛ</span></a>
+                <a href="#contact"><span class="en-text">Contact</span><span class="am-text">ያግኙን</span></a>
+                <a href="https://wa.me/251938266882" class="mobile-whatsapp" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    <span class="en-text">Chat on WhatsApp</span><span class="am-text">በዋትስአፕ ያግኙን</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <img class="hero-photo" src="sofa6.png" alt="Warm modern living room furnished with a sofa and wooden furniture" fetchpriority="high">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+            <div class="hero-copy reveal">
+                <p class="hero-eyebrow"><span class="hero-eyebrow-mark"></span><span class="en-text">Thoughtfully made in Bishoftu</span><span class="am-text">በቢሾፍቱ በጥንቃቄ የተሰራ</span></p>
+                <h1>
+                    <span class="en-block"><span class="hero-script">Your Imagination,</span><span class="hero-title-line">Our Creation</span></span>
+                    <span class="am-block"><span class="hero-script">የእርስዎ ምናብ፣</span><span class="hero-title-line">የእኛ ጥበብ</span></span>
+                </h1>
+                <p class="hero-description">
+                    <span class="en-text">Beautiful, custom-made furniture designed around your home and your life.</span>
+                    <span class="am-text">ለቤትዎና ለኑሮዎ የተዘጋጁ ውብ እና በብጁ የተሰሩ የቤት ዕቃዎች።</span>
+                </p>
+                <div class="hero-actions">
+                    <a href="#products" class="hero-button hero-button-primary">
+                        <span class="en-text">Explore our collection</span><span class="am-text">ምርቶቻችንን ይመልከቱ</span>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://wa.me/251938266882" class="hero-button hero-button-secondary" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        <span class="en-text">Chat with us</span><span class="am-text">ያነጋግሩን</span>
+                    </a>
+                </div>
+            </div>
+            <a href="#categories" class="hero-scroll" aria-label="Scroll to furniture categories">
+                <span></span>
+            </a>
+        </div>
+    </section>
+
+    <section id="categories" class="category-section" aria-label="Browse furniture categories">
+        <div class="section-shell">
+            <div class="category-heading">
+                <div>
+                    <span class="section-kicker"><span class="en-text">Find your style</span><span class="am-text">የሚመርጡትን ይምረጡ</span></span>
+                    <h2><span class="en-text">Made for every room</span><span class="am-text">ለእያንዳንዱ ክፍል የተሰራ</span></h2>
+                </div>
+                <a href="#products" class="all-products-link"><span class="en-text">View all products</span><span class="am-text">ሁሉንም ይመልከቱ</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="category-grid">
+                <a href="#category-sofas" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+                    <span class="category-label"><span class="en-text">Sofas</span><span class="am-text">ሶፋዎች</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                </a>
+                <a href="#category-beds" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+                    <span class="category-label"><span class="en-text">Beds</span><span class="am-text">አልጋዎች</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                </a>
+                <a href="#category-dining" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+                    <span class="category-label"><span class="en-text">Dining</span><span class="am-text">የመመገቢያ ጠረጴዛዎች</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                </a>
+                <a href="#category-wardrobes" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+                    <span class="category-label"><span class="en-text">Wardrobes</span><span class="am-text">ቁምሳጥኖች</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                </a>
+                <a href="#category-tv" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1601760562234-9814eea6663a?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+                    <span class="category-label"><span class="en-text">TV stands</span><span class="am-text">የቲቪ ማቆሚያ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                </a>
+                <a href="#category-office" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+                    <span class="category-label"><span class="en-text">Office</span><span class="am-text">የቢሮ ዕቃዎች</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits-strip" aria-label="Why choose Melaku Furniture">
+        <div class="benefits-inner">
+            <div class="benefit-item">
+                <span class="benefit-icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></span>
+                <span><strong><span class="en-text">Premium quality</span><span class="am-text">ከፍተኛ ጥራት</span></strong><small><span class="en-text">Made to last</span><span class="am-text">ለረጅም ጊዜ የሚቆይ</span></small></span>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i></span>
+                <span><strong><span class="en-text">Custom design</span><span class="am-text">በብጁ ዲዛይን</span></strong><small><span class="en-text">Made for your space</span><span class="am-text">ለቦታዎ የተሰራ</span></small></span>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                <span><strong><span class="en-text">Made in Bishoftu</span><span class="am-text">በቢሾፍቱ የተሰራ</span></strong><small><span class="en-text">Local craftsmanship</span><span class="am-text">የአካባቢ ጥበብ</span></small></span>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon"><i class="fa-solid fa-handshake-angle" aria-hidden="true"></i></span>
+                <span><strong><span class="en-text">Personal service</span><span class="am-text">የግል አገልግሎት</span></strong><small><span class="en-text">Here to help</span><span class="am-text">ልንረዳዎ ዝግጁ ነን</span></small></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-20 bg-brand-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-wood font-semibold tracking-widest uppercase text-sm mb-2 block">
+                    <span class="en-text">Our Products</span><span class="am-text">ምርቶቻችን</span>
+                </span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-navy">
+                    <span class="en-text">Furniture For Every Space</span>
+                    <span class="am-text">ለእያንዳንዱ ቦታ የሚሆን የቤት ዕቃ</span>
+                </h2>
+                <div class="w-20 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Product Categories Container -->
+            <div class="space-y-20">
+                
+                <!-- Category: Sofas -->
+                <div id="category-sofas" class="reveal product-category">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">Sofas</span><span class="am-text">ሶፋዎች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Sofa 1 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa1.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 1">
+                        </div>
+                        <!--sofa 2-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 2">
+                        </div>
+                        <!--sofa 3-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa6.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa6.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa6.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa1.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa1.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa1.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa2.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="sofa6.png" class="w-full h-64 object-cover rounded-xl" alt="Sofa 3">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Beds -->
+                <div id="category-beds" class="reveal product-category">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">Beds</span><span class="am-text">አልጋዎች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!--bed 1 -->
+                       <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed1.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 1">
+                        </div>
+                       <!--bed 2-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="bed2.png" class="w-full h-64 object-cover rounded-xl" alt="Bed 2">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Wardrobes -->
+                <div id="category-wardrobes" class="reveal product-category">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">Wardrobes</span><span class="am-text">ቁምሳጥኖች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!--wardrobe 1 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe1.png" class="w-full h-64 object-cover rounded-xl" alt="Wardrobe Design">
+                        </div>
+                        <!--wardrobe 2 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe2.png" class="w-full h-64 object-cover rounded-xl" alt="Modern Wardrobe">
+                        </div>
+                        <!--wardrobe 3-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe3.png" class="w-full h-64 object-cover rounded-xl" alt="Modern Wardrobe">
+                        </div>
+                         <!--wardrobe 4-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe4.png" class="w-full h-64 object-cover rounded-xl" alt="Modern Wardrobe">
+                        </div>
+                         <!--wardrobe 5-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe4.png" class="w-full h-64 object-cover rounded-xl" alt="Modern Wardrobe">
+                        </div>
+                         <!--wardrobe 6-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe3.png" class="w-full h-64 object-cover rounded-xl" alt="Modern Wardrobe">
+                        </div>
+                         <!--wardrobe 7-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="wardrobe2.png" class="w-full h-64 object-cover rounded-xl" alt="Modern Wardrobe">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Dining Tables -->
+                <div id="category-dining" class="reveal product-category">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">Dining Tables</span><span class="am-text">የመመገቢያ ጠረጴዛዎች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!--dining table 1 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning%20table1.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 1">
+                        </div>
+                        <!--dining table 2 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="dinning table2.png" class="w-full h-64 object-cover rounded-xl" alt="Dining Table 2">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: TV Stands -->
+                <div id="category-tv" class="reveal product-category">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">TV Stands</span><span class="am-text">የቲቪ ማቆሚያዎች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- TV Stand 1 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="tv stand1.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1601760562234-9814eea6663a?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Modern TV Stand">
+                        </div>
+                        <!-- TV Stand 2 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="tv stand2.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1593696140826-c58b021acf8b?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Wooden TV Unit">
+                        </div>
+                        <!-- TV Stand 3 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="tv stand3.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Minimalist TV Stand">
+                        </div>
+                        <!-- TV Stand 3 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="tv stand4.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Minimalist TV Stand">
+                        </div>
+                        <!-- TV Stand 3 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="tv stand3.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Minimalist TV Stand">
+                        </div>
+                        <!-- TV Stand 3 -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="tv stand3.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Minimalist TV Stand">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Office Furniture -->
+                <div id="category-office" class="reveal product-category">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">Office Furniture</span><span class="am-text">የቢሮ ዕቃዎች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Meeting room -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="office meeting.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Office Desk">
+                        </div>
+                        <!-- Office Setup -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="office 1.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Office Setup">
+                        </div>
+                        <!-- Executive Desk -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="office 2.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Executive Desk">
+                        </div>
+                        <!-- Executive Desk -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="office 4.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Executive Desk">
+                        </div>
+                        <!-- Executive Desk -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="office 3.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Executive Desk">
+                        </div>
+                        <!-- Executive Desk -->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="office 2.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Executive Desk">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Doors & Windows -->
+                <div class="reveal">
+                    <div class="flex items-end justify-between mb-6 border-b border-gray-200 pb-3">
+                        <h3 class="text-2xl font-bold text-brand-navy font-serif">
+                            <span class="en-text">Doors & Windows</span><span class="am-text">በሮች እና መስኮቶች</span>
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!--door1-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="https://i.pinimg.com/736x/54/be/10/54be1092654919358828e4bc9abc4f82.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Elegant Main Door">
+                        </div>
+                        <!--door2-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="https://i.pinimg.com/736x/c4/db/fd/c4dbfd702ed2872332ba478347a58346.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517581177682-a085bc7fcb10?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Wooden Door">
+                        </div>
+                        <!--door 3-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container sm:hidden lg:block">
+                            <img src="door22.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80';" class="w-full h-64 object-cover rounded-xl" alt="Custom Window">
+                        </div>
+                        <!--door4-->
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div><div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door2.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                        <div class="bg-white rounded-2xl p-3 shadow-sm border border-gray-100 img-zoom-container">
+                            <img src="door23.png" class="w-full h-64 object-cover rounded-xl" alt="Door 2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="custom" class="py-20 bg-brand-navy relative overflow-hidden">
+        <!-- Abstract patterns -->
+        <div class="absolute top-0 right-0 w-64 h-64 border-[40px] border-white/5 rounded-full -translate-y-1/2 translate-x-1/3"></div>
+        <div class="absolute bottom-0 left-0 w-40 h-40 bg-brand-wood/20 rounded-full translate-y-1/2 -translate-x-1/2 blur-2xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <span class="text-brand-wood font-semibold tracking-widest uppercase text-sm mb-2 block">
+                        <span class="en-text">Bespoke Solutions</span><span class="am-text">በብጁ የተሰሩ መፍትሄዎች</span>
+                    </span>
+                    <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+                        <span class="en-text">Custom Furniture Made for Your Needs</span>
+                        <span class="am-text">ለእርስዎ ፍላጎት ተዘጋጅተው በብጁ የሚሰሩ የቤት ዕቃዎች</span>
+                    </h2>
+                    <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                        <span class="en-text">Need furniture made to your own design or size that fits your home? Visit our workshop in Bishoftu, choose the materials you want, discuss your preferred design, and we will craft furniture perfectly tailored to your needs.</span>
+                        <span class="am-text">ለቤትዎ የሚመጥን በራስዎ ዲዛይን ወይም መጠን የተሰራ የቤት ዕቃ ይፈልጋሉ? በቢሾፍቱ የሚገኘውን ወርክሾፓችንን ይጎብኙ፣ የሚፈልጉትን እቃ ይምረጡ፣ የሚመርጡትን ዲዛይን ይወያዩ፣ እና እኛ ለእርስዎ ፍላጎት የተዘጋጀ የቤት ዕቃ እንሰራለን።</span>
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="bg-brand-wood hover:bg-brand-woodHover text-white px-8 py-3.5 rounded-full text-base font-medium transition-all shadow-lg hover:shadow-xl flex items-center gap-2">
+                            <i class="fa-solid fa-phone"></i>
+                            <span class="en-text">Call Now</span><span class="am-text">አሁኑኑ ይደውሉ</span>
+                        </a>
+                        <a href="#contact" class="bg-transparent border border-white hover:bg-white/10 text-white px-8 py-3.5 rounded-full text-base font-medium transition-all flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg text-[#25D366]"></i>
+                            <span class="en-text">WhatsApp Us</span><span class="am-text">በዋትስአፕ ያግኙን</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="reveal delay-200">
+                    <form id="customRequestForm" class="request-card" aria-label="Custom furniture inquiry form">
+                        <h3 class="font-serif text-2xl font-bold text-brand-navy mb-2">
+                            <span class="en-text">Tell us what you need</span>
+                            <span class="am-text">የሚፈልጉትን ይንገሩን</span>
+                        </h3>
+                        <p class="text-sm text-gray-600 mb-6">
+                            <span class="en-text">Share a few details and continue the conversation on WhatsApp.</span>
+                            <span class="am-text">ጥቂት ዝርዝሮችን ያጋሩንና በዋትስአፕ ውይይቱን ይቀጥሉ።</span>
+                        </p>
+
+                        <div class="request-fields">
+                            <label class="request-field">
+                                <span><span class="en-text">Your name</span><span class="am-text">ስምዎ</span></span>
+                                <input name="name" type="text" autocomplete="name" required
+                                       placeholder="e.g. Abebe">
+                            </label>
+                            <label class="request-field">
+                                <span><span class="en-text">Phone number</span><span class="am-text">ስልክ ቁጥር</span></span>
+                                <input name="phone" type="tel" autocomplete="tel" required
+                                       placeholder="+251 9...">
+                            </label>
+                            <label class="request-field">
+                                <span><span class="en-text">Furniture type</span><span class="am-text">የቤት ዕቃ አይነት</span></span>
+                                <select name="furniture" required>
+                                    <option value="" selected disabled>
+                                        Choose a furniture type / የቤት ዕቃ ይምረጡ
+                                    </option>
+                                    <option value="Sofa">Sofa / ሶፋ</option>
+                                    <option value="Bed">Bed / አልጋ</option>
+                                    <option value="Wardrobe">Wardrobe / ቁምሳጥን</option>
+                                    <option value="Dining table">Dining table / የመመገቢያ ጠረጴዛ</option>
+                                    <option value="Office furniture">Office furniture / የቢሮ ዕቃ</option>
+                                    <option value="Other">Other / ሌላ</option>
+                                </select>
+                            </label>
+                            <label class="request-field">
+                                <span><span class="en-text">Project details (optional)</span><span class="am-text">የፕሮጀክት ዝርዝር (አማራጭ)</span></span>
+                                <textarea name="details" rows="3" placeholder="Size, design, materials, or questions"></textarea>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="request-submit">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            <span class="en-text">Send inquiry on WhatsApp</span>
+                            <span class="am-text">ጥያቄውን በዋትስአፕ ይላኩ</span>
+                        </button>
+                        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-wood font-semibold tracking-widest uppercase text-sm mb-2 block">
+                    <span class="en-text">Who We Are</span><span class="am-text">እኛ ማን ነን</span>
+                </span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-navy">
+                    <span class="en-text">About Melaku Furniture</span>
+                    <span class="am-text">ስለ መላኩ ፈርኒቸር</span>
+                </h2>
+                <div class="w-20 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Business Story Placeholder -->
+                <div class="bg-brand-cream rounded-2xl p-8 border border-gray-100 text-left reveal delay-100">
+                    <div class="w-16 h-16 bg-white rounded-full shadow-sm mb-6 flex items-center justify-center text-brand-wood text-2xl">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-4">
+                        <span class="en-text">Our Story</span><span class="am-text">የእኛ ታሪክ</span>
+                    </h3>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="mb-2"><span class="en-text"><strong>[ When did you start? ]</strong> Add the founding year</span></li>
+                        <li class="mb-2"><span class="en-text"><strong>[ Your inspiration ]</strong> What got you into furniture?</span></li>
+                        <li class="mb-2"><span class="en-text"><strong>[ Your passion ]</strong> What do you love most about the craft?</span></li>
+                        <li><span class="en-text"><strong>[ Your vision ]</strong> Where do you see the business going?</span></li>
+                    </ul>
+                </div>
+
+                <!-- Mission Placeholder -->
+                <div class="bg-brand-cream rounded-2xl p-8 border border-gray-100 text-left reveal delay-200">
+                    <div class="w-16 h-16 bg-white rounded-full shadow-sm mb-6 flex items-center justify-center text-brand-wood text-2xl">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-4">
+                        <span class="en-text">Our Mission</span><span class="am-text">ተልዕኳችን</span>
+                    </h3>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="mb-2"><span class="en-text"><strong>[ Quality commitment ]</strong> Why quality matters to you</span></li>
+                        <li class="mb-2"><span class="en-text"><strong>[ Customer focus ]</strong> How you serve customers</span></li>
+                        <li class="mb-2"><span class="en-text"><strong>[ Innovation ]</strong> What makes your work different?</span></li>
+                        <li><span class="en-text"><strong>[ Long-term goal ]</strong> Your vision for growth</span></li>
+                    </ul>
+                </div>
+
+                <!-- Team/Workshop Placeholder -->
+                <div class="bg-brand-cream rounded-2xl p-8 border border-gray-100 text-left reveal delay-300">
+                    <div class="w-16 h-16 bg-white rounded-full shadow-sm mb-6 flex items-center justify-center text-brand-wood text-2xl">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-4">
+                        <span class="en-text">Workshop & Team</span><span class="am-text">ወርክሾፕ እና ቡድን</span>
+                    </h3>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="mb-2"><span class="en-text"><strong>[ Team size ]</strong> How many skilled craftsmen work with you?</span></li>
+                        <li class="mb-2"><span class="en-text"><strong>[ Experience level ]</strong> Combined years of craftsmanship</span></li>
+                        <li class="mb-2"><span class="en-text"><strong>[ Equipment & tools ]</strong> What technology/equipment you use</span></li>
+                        <li><span class="en-text"><strong>[ Workshop location ]</strong> Where you're based in Bishoftu</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-brand-cream border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <!-- Contact Info -->
+                <div class="reveal">
+                    <span class="text-brand-wood font-semibold tracking-widest uppercase text-sm mb-2 block">
+                        <span class="en-text">Get In Touch</span><span class="am-text">ያግኙን</span>
+                    </span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-navy mb-8">
+                        <span class="en-text">Visit Our Workshop</span>
+                        <span class="am-text">ወርክሾፓችንን ይጎብኙ</span>
+                    </h2>
+
+                    <div class="space-y-6">
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center flex-shrink-0 text-brand-wood">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-1">
+                                    <span class="en-text">Phone</span><span class="am-text">ስልክ</span>
+                                </h4>
+                                <p class="text-lg font-medium text-brand-navy"><a href="tel:+251938266882" class="hover:text-brand-wood transition-colors">+251 938 266 882</a></p>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center flex-shrink-0 text-[#25D366]">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-1">
+                                    <span class="en-text">WhatsApp</span><span class="am-text">ዋትስአፕ</span>
+                                </h4>
+                                <p class="text-lg font-medium text-brand-navy"><a href="https://wa.me/251938266882" class="hover:text-brand-wood transition-colors">+251 938 266 882</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Location -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center flex-shrink-0 text-red-500">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-1">
+                                    <span class="en-text">Location</span><span class="am-text">አድራሻ</span>
+                                </h4>
+                                <p class="text-lg font-medium text-brand-navy">
+                                    <a href="https://maps.app.goo.gl/rQK7uh5bSxrk71Vh9?g_st=ac" target="_blank" class="hover:text-brand-wood transition-colors flex items-center gap-2">
+                                        <span class="en-text">Bishoftu, Ethiopia</span><span class="am-text">ቢሾፍቱ, ኢትዮጵያ</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center flex-shrink-0 text-brand-wood">
+                                <i class="fa-solid fa-envelope text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-1">
+                                    <span class="en-text">Email</span><span class="am-text">ኢሜይል</span>
+                                </h4>
+                                <p class="text-lg font-medium text-brand-navy"><a href="mailto:melakut480@gmail.com" class="hover:text-brand-wood transition-colors">melakut480@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Directions Button -->
+                        <div class="mt-6">
+                            <a href="https://maps.app.goo.gl/rQK7uh5bSxrk71Vh9?g_st=ac" target="_blank" class="inline-flex items-center gap-2 bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-full font-semibold transition-all shadow-md hover:shadow-lg">
+                                <i class="fa-solid fa-directions"></i>
+                                <span class="en-text">Get Directions</span><span class="am-text">መስመር ይዘዋወሩ</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="mt-10">
+                        <h4 class="text-sm font-bold text-brand-navy uppercase tracking-wider mb-4">
+                            <span class="en-text">Follow Us</span><span class="am-text">ይከታተሉን</span>
+                        </h4>
+                        <div class="flex gap-4">
+                            <a href="https://www.facebook.com/profile.php?id=61593014336850" target="_blank" class="w-10 h-10 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-navy hover:bg-brand-wood hover:text-white transition-colors">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/melatech11?igsh=N3E1d3g1eGJrd2V6" target="_blank" class="w-10 h-10 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-navy hover:bg-brand-wood hover:text-white transition-colors">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@melaku1375" target="_blank" class="w-10 h-10 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-navy hover:bg-brand-wood hover:text-white transition-colors">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="reveal delay-200 h-full min-h-[400px] rounded-2xl overflow-hidden shadow-xl border-4 border-white">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3935.8189445558847!2d38.95777!3d8.80333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b76c5c5c5c5c5%3A0x0!2sMelaku%20Furniture%20Workshop!5e0!3m2!1sen!2set!4v1700000000000" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-navy text-white pt-16 pb-8 border-t-4 border-brand-wood">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-6">
+                
+                <div class="flex items-center gap-3">
+                    <img src="logo.jpg" alt="Melaku Furniture Logo" class="h-16 md:h-20 w-auto object-contain bg-white/5 rounded-xl p-1">
+                </div>
+                
+                <p class="text-brand-cream/80 text-sm font-serif italic text-center">
+                    <span class="en-text">"Your Imagination, Our Creation"</span>
+                    <span class="am-text">"የእርስዎ ምናብ፣ የእኛ ጥበብ"</span>
+                </p>
+                
+                <div class="flex gap-4">
+                     <!-- Social links in footer -->
+                    <a href="https://www.facebook.com/profile.php?id=61593014336850" target="_blank" class="text-white/70 hover:text-brand-wood transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/melatech11?igsh=N3E1d3g1eGJrd2V6" target="_blank" class="text-white/70 hover:text-brand-wood transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@melaku1375" target="_blank" class="text-white/70 hover:text-brand-wood transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-white/50">
+                <p>Copyright © 2026 Melaku Furniture.</p>
+                <p class="mt-2 md:mt-0">
+                    <span class="en-text">All rights reserved. Designed in Bishoftu.</span>
+                    <span class="am-text">መብቱ በሕግ የተጠበቀ ነው። በቢሾፍቱ የተሰራ።</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

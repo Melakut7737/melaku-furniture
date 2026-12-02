@@ -1,0 +1,13 @@
+# Secret files
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Temporary files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
